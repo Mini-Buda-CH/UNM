@@ -1,0 +1,12 @@
+{
+  "name": "uno-no-mercy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "serve": "python3 -m http.server 8000",
+    "format": "prettier --write \"src/**/*.{js,css}\" tests tools index.html",
+    "check": "node tools/check_style.mjs"
+  }
+}
