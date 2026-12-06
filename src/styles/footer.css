@@ -1,0 +1,102 @@
+.site-footer {
+  margin-top: 48px;
+  padding-top: 40px;
+  background: var(--color-night);
+  color: var(--color-white);
+}
+
+.footer-in {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: 16px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  padding-bottom: 32px;
+}
+
+.footer-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.footer-grid b {
+  margin-bottom: 4px;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.footer-grid p {
+  margin: 8px 0 0;
+  color: var(--color-footer-text);
+  font-size: 15px;
+}
+
+.footer-grid a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-leaf);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-grid a:hover {
+  text-decoration: underline;
+}
+
+.footer-grid .footer-brand {
+  gap: 12px;
+  color: var(--color-white);
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.footer-logo img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.site-footer .legal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-block: 16px;
+  border-top: 1px solid var(--line-footer);
+  color: var(--color-footer-muted);
+  font-size: 14px;
+}
+
+body.in-game .site-footer {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-footer .legal {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 900px) {
+  .footer-grid {
+    grid-template-columns:
+      minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr)
+      minmax(0, 0.8fr);
+    gap: 32px;
+  }
+
+  .footer-grid .footer-logo {
+    align-items: flex-end;
+  }
+}

@@ -1,0 +1,23 @@
+import { lsGet } from './dom.js';
+import { playerId } from '../services/net.js';
+
+export const MAX_PLAYERS = 20;
+
+export const me = playerId();
+
+export const ui = {
+  screen: 'home',
+  name: lsGet('uno-name'),
+  err: '',
+  busy: false,
+  lobby: null,
+  view: null,
+  play: null,
+  pick: null,
+};
+
+export const session = {
+  host: null,
+  guest: null,
+  render: () => {},
+};

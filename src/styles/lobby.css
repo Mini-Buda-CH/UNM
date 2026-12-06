@@ -1,0 +1,26 @@
+.roomcode {
+  color: var(--color-green-deep);
+  font-weight: 900;
+  font-size: clamp(44px, 14vw, 88px);
+  letter-spacing: 0.12em;
+  line-height: 1.1;
+}
+
+.plist {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plist li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius);
+  font-weight: 700;
+}

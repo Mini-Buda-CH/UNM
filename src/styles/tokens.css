@@ -1,0 +1,44 @@
+:root {
+  --color-paper: #ffffff;
+  --color-white: #ffffff;
+  --color-charcoal: #4b4b4b;
+  --color-body: #6b6b6b;
+  --color-faded: #afafaf;
+  --color-line: #e5e5e5;
+  --color-field: #8f8f8f;
+  --color-disabled: #8b8b8b;
+  --color-disabled-wash: #f4f4f4;
+
+  --color-green: #58cc02;
+  --color-green-deep: #46a302;
+  --color-green-wash: #d7ffb8;
+  --color-green-text: #2a6600;
+  --color-button-text: #0e3300;
+  --color-leaf: #a5ed6e;
+
+  --color-blue: #1cb0f6;
+  --color-blue-ink: #0c75aa;
+
+  --color-danger: #a11d22;
+  --color-danger-edge: #e5484d;
+  --color-danger-wash: #ffe7e7;
+
+  --color-night: #000437;
+  --color-footer-text: #d9dcef;
+  --color-footer-muted: #c6c9e0;
+
+  --color-card-red: #e0263b;
+  --color-card-blue: #2b78c7;
+  --color-card-yellow: #f0b323;
+  --color-card-green: #2e9b45;
+  --color-yellow-text: #3a2a00;
+
+  --color-overlay: rgba(75, 75, 75, 0.6);
+  --line-footer: rgba(255, 255, 255, 0.18);
+
+  --radius: 12px;
+  --gap: 12px;
+  --font:
+    'Nunito', 'Nunito Sans', ui-sans-serif, system-ui, -apple-system,
+    'Segoe UI', Roboto, sans-serif;
+}
