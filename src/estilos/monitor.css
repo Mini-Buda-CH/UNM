@@ -1,0 +1,105 @@
+.monitor {
+  width: min(100% - 48px, 1280px);
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding-block: var(--espacio-5);
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-4);
+  margin-bottom: var(--espacio-5);
+}
+
+.barra .logo {
+  width: 56px;
+  height: 56px;
+}
+
+.barra .eyebrow {
+  flex: 1;
+  margin: 0;
+}
+
+.monitor-sala {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--espacio-5);
+  align-items: start;
+}
+
+.codigo-panel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--espacio-5);
+}
+
+.qr svg {
+  display: block;
+  width: clamp(200px, 20vw, 300px);
+  height: auto;
+  border-radius: var(--radio-tarjeta);
+}
+
+.clave small {
+  color: var(--color-tenue);
+  overflow-wrap: anywhere;
+}
+
+.monitor-mesa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: var(--espacio-5);
+}
+
+.monitor-centro {
+  display: grid;
+  gap: var(--espacio-5);
+  align-content: start;
+  justify-items: center;
+}
+
+.monitor-centro .pile img {
+  width: clamp(120px, 14vw, 180px);
+}
+
+.monitor-centro .log {
+  max-height: 10em;
+  width: 100%;
+  font-size: 16px;
+}
+
+.monitor-jugadores {
+  display: grid;
+  gap: var(--espacio-2);
+  align-content: start;
+}
+
+.monitor-jugadores .opp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-2);
+  padding: var(--espacio-3) var(--espacio-4);
+  font-size: 16px;
+}
+
+.monitor-jugadores .opp b {
+  max-width: 160px;
+  margin: 0;
+  font-size: 16px;
+}
+
+@media (max-width: 899px) {
+  .monitor-sala,
+  .monitor-mesa,
+  .codigo-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.monitor-centro .log {
+  text-align: center;
+}
