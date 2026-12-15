@@ -43,3 +43,6 @@ assets/                   cartas y logo
 docs/                     reglas y requerimientos
 ```
 
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
