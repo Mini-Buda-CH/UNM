@@ -1,0 +1,70 @@
+.inicio {
+  display: grid;
+  gap: var(--espacio-4);
+  align-content: center;
+  width: min(100% - 48px, 480px);
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding-block: var(--espacio-6);
+}
+
+.inicio h1 {
+  margin: 0;
+  font-size: clamp(44px, 14vw, 80px);
+}
+
+.inicio .cuerpo {
+  margin: 0 0 var(--espacio-2);
+  font-size: 20px;
+}
+
+.logo-grande {
+  width: 88px;
+  height: 88px;
+}
+
+.acciones {
+  display: grid;
+  gap: var(--espacio-5);
+}
+
+.unirse {
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.unirse label {
+  color: var(--color-tenue);
+}
+
+.fila {
+  display: flex;
+  gap: var(--espacio-2);
+}
+
+.fila input {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-flotante {
+  position: fixed;
+  top: calc(16px + env(safe-area-inset-top));
+  right: 16px;
+}
+
+.topbar .logo {
+  flex: none;
+  width: 56px;
+  height: 56px;
+}
+
+.topbar .eyebrow {
+  flex: 1;
+  margin: 0;
+}
+
+.fila input.code {
+  font-size: 20px;
+  text-align: left;
+}
